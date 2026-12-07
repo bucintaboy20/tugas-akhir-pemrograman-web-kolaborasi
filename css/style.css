@@ -1,0 +1,70 @@
+body {
+    background-color: #F5F7F3;
+    color: #26352F;
+    font-family: Arial, sans-serif;
+}
+
+
+/* PENGATURAN NAVBAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+/* MENU NAVIGASI */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+/* TOMBOL AKUN */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #214C40;
+}
+
+/* LINK NAVIGASI */
+
+nav a {
+    text-decoration: none;
+    color: #26352F;
+}
+
+/* DESAIN TOMBOL AKUN */
+
+.nav-buttons a {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* TOMBOL MASUK */
+
+.nav-buttons a:first-child {
+    border: 1px solid #214C40;
+    color: #214C40;
+}
+
+/* TOMBOL DAFTAR */
+
+.nav-buttons a:last-child {
+    background-color: #214C40;
+    color: white;
+}

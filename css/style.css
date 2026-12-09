@@ -5,7 +5,7 @@ body {
 }
 
 
-/* PENGATURAN NAVBAR */
+/*---- PENGATURAN NAVBAR ----- */
 
 nav {
     display: flex;
@@ -45,6 +45,7 @@ nav ul {
 nav a {
     text-decoration: none;
     color: #26352F;
+    transition: color 0.3s ease;
 }
 
 /* DESAIN TOMBOL AKUN */
@@ -67,4 +68,20 @@ nav a {
 .nav-buttons a:last-child {
     background-color: #214C40;
     color: white;
+}
+
+/* HOVER MENU NAVIGASI */
+
+nav ul li a:hover {
+    color: #70A58B;
+}
+
+/* RESPONSIVE NAVBAR */
+@media (max-width: 480px) {
+    nav {
+    padding: 15px 12px;
+    }
+    .logo {
+    font-size: 20px;
+    }
 }
